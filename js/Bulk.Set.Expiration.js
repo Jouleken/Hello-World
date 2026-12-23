@@ -8,8 +8,8 @@
 // @match        https://*.jinritemai.com/*
 // @grant        none
 // @run-at       document-idle
-// @downloadURL https://cdn.jsdelivr.net/gh/Jouleken/Hello-World/js/jm-silent.user.js
-// @updateURL https://cdn.jsdelivr.net/gh/Jouleken/Hello-World/js/jm-silent.user.js
+// @downloadURL https://cdn.jsdelivr.net/gh/Jouleken/Hello-World/js/Bulk.Set.Expiration.js
+// @updateURL https://cdn.jsdelivr.net/gh/Jouleken/Hello-World/js/Bulk.Set.Expiration.js
 // ==/UserScript==
 
 (function () {
